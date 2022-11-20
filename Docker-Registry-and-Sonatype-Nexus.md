@@ -34,6 +34,10 @@ Global Flags:
 Use "epyon registry [command] --help" for more information about a command.
 ```
 
+## Authentication
+
+The `-u` and `-p` flags can be used to set the username and password for authentication (if required by the server).
+
 ## Listing images
 
 ```
