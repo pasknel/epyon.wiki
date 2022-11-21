@@ -49,7 +49,7 @@ Sonarqube API token can be specified with the `-t` flag.
 
 `epyon sonarqube list-projects -s http://SERVER:PORT`
 
-## Downloading projects
+## Download projects
 
 `epyon sonarqube download-projects -s http://SERVER:PORT`
 
