@@ -3,7 +3,7 @@
 The `epyon gitlab` command can be used to interact with a Gitlab server.
 
 ```
-$ ./epyon gitlab -h
+$ epyon gitlab -h
 Options for Gitlab Interaction
 
 Usage:
