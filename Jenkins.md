@@ -45,16 +45,24 @@ Jenkins API token can be specified with the `-t` flag.
 
 ## Listing users
 
-`$ epyon jenkins list-users -s http://SERVER`
+```
+$ epyon jenkins list-users -s http://SERVER
+```
 
 ## Listing jobs
 
-`$ epyon jenkins list-jobs -s http://SERVER`
+```
+$ epyon jenkins list-jobs -s http://SERVER
+```
 
 ## Download outputs from builds
 
-`$ epyon jenkins get-outputs -s http://SERVER`
+```
+$ epyon jenkins get-outputs -s http://SERVER
+```
 
 ## Download artifacts from builds
 
-`$ epyon jenkins download-artifacts -s http://SERVER`
+```
+$ epyon jenkins download-artifacts -s http://SERVER
+```
