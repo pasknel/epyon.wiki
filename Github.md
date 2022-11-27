@@ -49,50 +49,74 @@ Github API token can be specified with the `-t` flag.
 
 ## Get info about the current user
 
-`epyon github whoami -s https://SERVER -t TOKEN`
+```
+$ epyon github whoami -t TOKEN
+```
 
 ## View list of teams the user belong to
 
-`epyon github list-user-teams -s https://SERVER -t TOKEN`
+```
+$ epyon github list-user-teams -t TOKEN
+```
 
 ## View list of organizations the user is a member of
 
-`epyon github list-orgs -s https://SERVER -t TOKEN`
+```
+$ epyon github list-orgs -t TOKEN
+```
 
 ## Listing user repositories
 
-`epyon github list-repos -s https://SERVER -t TOKEN`
+```
+$ epyon github list-repos -t TOKEN
+```
 
 ## View list of repositories from a specific organization
 
-`epyon github list-org-repos -s https://SERVER -t TOKEN -o ORGANIZATION`
+```
+$ epyon github list-org-repos -t TOKEN -o ORGANIZATION
+```
 
 ## View list of members from a specific organization
 
-`epyon github list-org-members -s https://SERVER -t TOKEN -o ORGANIZATION`
+```
+$ epyon github list-org-members -t TOKEN -o ORGANIZATION
+```
 
 ## Download user repositories
 
-`epyon github download-projects -s https://SERVER -t TOKEN`
+```
+$ epyon github download-projects -t TOKEN
+```
 
 ## Download repositories from a specific organization
 
-`epyon github download-org-projects -s https://SERVER -t TOKEN -o ORGANIZATION`
+```
+$ epyon github download-org-projects -t TOKEN -o ORGANIZATION
+```
 
 ## Download logs (outputs) from workflow runs
 
-`epyon github get-logs -s https://SERVER -t TOKEN`
+```
+$ epyon github get-logs -t TOKEN
+```
 
 ## Download artifacts from workflow runs
 
-`epyon github get-artifacts -s https://SERVER -t TOKEN`
+```
+$ epyon github get-artifacts -t TOKEN
+```
 
 ## View list of workflows from a specific organization
 
-`epyon github list-org-workflows -s https://SERVER -t TOKEN -o ORGANIZATION`
+```
+$ epyon github list-org-workflows -t TOKEN -o ORGANIZATION
+```
 
 ## View list of secrets from repositories
 
 This command requires owner/admin privileges
 
-`epyon github list-repo-secrets `
+```
+$ epyon github list-repo-secrets -t TOKEN
+```
