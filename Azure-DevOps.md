@@ -47,28 +47,42 @@ Personal Access Token (PAT) can be specified with the `-t` flag.
 
 ## Listing projects
 
-`$ epyon azure list-projects -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure list-projects -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Listing repositories
 
-`$ epyon azure list-repos -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure list-repos -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Download repositories (projects)
 
-`$ epyon azure download-repos -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure download-repos -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Listing pipelines
 
-`$ epyon azure list-pipelines -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure list-pipelines -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Listing builds from pipelines
 
-`$ epyon azure list-builds -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure list-builds -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Download outputs from builds
 
-`$ epyon azure get-builds -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure get-builds -o https://dev.azure.com/myorg -t TOKEN
+```
 
 ## Download artifacts from builds
 
-`$ epyon azure download-artifacts -o https://dev.azure.com/myorg -t TOKEN`
+```
+$ epyon azure download-artifacts -o https://dev.azure.com/myorg -t TOKEN
+```
