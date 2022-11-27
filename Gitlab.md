@@ -48,26 +48,38 @@ Gitlab API token can be specified with the `-t` flag.
 
 ## Get info about the current user
 
-`epyon gitlab whoami -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab whoami -s https://SERVER -t TOKEN
+```
 
 ## Listing projects
 
-`epyon gitlab list-projects -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab list-projects -s https://SERVER -t TOKEN
+```
 
 ## Download projects
 
-`epyon gitlab download-projects -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab download-projects -s https://SERVER -t TOKEN
+```
 
 ## Listing users
 
-`epyon gitlab list-users -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab list-users -s https://SERVER -t TOKEN
+```
 
 ## Listing project variables
 
 This command requires project privileges (owner/administrator)
 
-`epyon gitlab list-vars -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab list-vars -s https://SERVER -t TOKEN
+```
 
 ## Download outputs from CI/CD jobs
 
-`epyon gitlab get-outputs -s https://SERVER -t TOKEN`
+```
+$ epyon gitlab get-outputs -s https://SERVER -t TOKEN
+```
