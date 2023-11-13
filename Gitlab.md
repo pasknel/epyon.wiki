@@ -11,13 +11,18 @@ Usage:
   epyon gitlab [command]
 
 Available Commands:
-  backdoor-token    Create backdoor token (Needs admin privs)
-  download-projects Download Gitlab Projects
-  get-outputs       Get Outputs from CI/CD Jobs
-  list-projects     List Gitlab Projects
-  list-users        List Gitlab Users
-  list-vars         List Projects Variables
-  whoami            Display info about the current user
+  backdoor-token     Create backdoor token (Needs admin privs)
+  download-projects  Download Gitlab Projects
+  get-outputs        Get Outputs from CI/CD Jobs
+  list-groups        List Gitlab Groups
+  list-groups-vars   List Groups Variables
+  list-instance-vars List Instance Variables
+  list-projects      List Gitlab Projects
+  list-snippets      List snippets
+  list-users         List Gitlab Users
+  list-vars          List Projects Variables
+  spray              Password Spray
+  whoami             Display info about the current user
 
 Flags:
   -h, --help              help for gitlab
@@ -30,6 +35,7 @@ Global Flags:
   -P, --proxy-pass string     Proxy Password
   -X, --proxy-server string   Proxy Server
   -U, --proxy-user string     Proxy User
+  -S, --socks-server string   SOCKS5 Server (ip:port)
   -K, --ssl-insecure          SSL Insecure (default true)
   -V, --verbose               Verbose
 
