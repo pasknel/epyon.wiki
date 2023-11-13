@@ -70,12 +70,32 @@ $ epyon gitlab download-projects -s https://SERVER -t TOKEN
 $ epyon gitlab list-users -s https://SERVER -t TOKEN
 ```
 
+## Listing groups
+
+```
+$ epyon gitlab list-groups -s https://SERVER -t TOKEN
+```
+
 ## Listing project variables
 
 This command requires project privileges (owner/administrator)
 
 ```
 $ epyon gitlab list-vars -s https://SERVER -t TOKEN
+```
+
+## Listing groups variables
+
+```
+$ epyon gitlab list-groups-vars -s https://SERVER -t TOKEN
+```
+
+## Listing instance variables
+
+This command requires administrator privileges
+
+```
+$ epyon gitlab list-instance-vars -s https://SERVER -t TOKEN
 ```
 
 ## Download outputs from CI/CD jobs
