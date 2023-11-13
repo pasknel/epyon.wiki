@@ -18,6 +18,8 @@ Available Commands:
   get-logs              Get logs from workflows runs
   list-org-members      List Organization Members
   list-org-repos        List Organization Repositories
+  list-org-secrets      List Organization Secrets (requires admin privs)
+  list-org-vars         List Organization Variables (requires admin privs)
   list-org-workflows    List Organization Workflows
   list-orgs             List organizations the user is a member of
   list-repo-secrets     List Repositories Secrets
@@ -34,11 +36,11 @@ Global Flags:
   -P, --proxy-pass string     Proxy Password
   -X, --proxy-server string   Proxy Server
   -U, --proxy-user string     Proxy User
+  -S, --socks-server string   SOCKS5 Server (ip:port)
   -K, --ssl-insecure          SSL Insecure (default true)
   -V, --verbose               Verbose
 
 Use "epyon github [command] --help" for more information about a command.
-
 ```
 
 ## Authentication
@@ -119,4 +121,20 @@ This command requires owner/admin privileges
 
 ```
 $ epyon github list-repo-secrets -t TOKEN
+```
+
+## View list of organization variables
+
+This command requires admin privileges
+
+```
+$ epyon github list-org-vars -t TOKEN -o ORGANIZATION
+```
+
+## View list of organization secrets
+
+This command requires admin privileges
+
+```
+$ epyon github list-org-secrets -t TOKEN -o ORGANIZATION
 ```
