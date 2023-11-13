@@ -19,6 +19,7 @@ Available Commands:
   list-pipelines     List Pipelines
   list-projects      List Projects
   list-repos         List Repositories
+  list-var-groups    List variable groups
 
 Flags:
   -h, --help           help for azure
@@ -29,6 +30,7 @@ Global Flags:
   -P, --proxy-pass string     Proxy Password
   -X, --proxy-server string   Proxy Server
   -U, --proxy-user string     Proxy User
+  -S, --socks-server string   SOCKS5 Server (ip:port)
   -K, --ssl-insecure          SSL Insecure (default true)
   -V, --verbose               Verbose
 
@@ -85,4 +87,10 @@ $ epyon azure get-builds -o https://dev.azure.com/myorg -t TOKEN
 
 ```
 $ epyon azure download-artifacts -o https://dev.azure.com/myorg -t TOKEN
+```
+
+## Listing variable groups
+
+```
+$ epyon azure list-var-groups -o https://dev.azure.com/myorg -t TOKEN
 ```
